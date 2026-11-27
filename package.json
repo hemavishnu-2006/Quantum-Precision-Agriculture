@@ -1,0 +1,17 @@
+{
+  "name": "quantum-precision-agriculture",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Quantum Precision Agriculture System - bilingual smart agriculture dashboard",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "keywords": [
+    "smart-agriculture",
+    "precision-agriculture",
+    "quantum-agriculture",
+    "dashboard"
+  ],
+  "license": "MIT"
+}

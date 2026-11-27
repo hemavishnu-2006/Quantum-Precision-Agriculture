@@ -1,0 +1,13 @@
+QUANTUM PRECISION AGRICULTURE SYSTEM - START HERE
+
+1. Install Node.js (version 18 or later) from https://nodejs.org/.
+2. Extract this project folder.
+3. Open the folder in Visual Studio Code.
+4. Open Terminal -> New Terminal.
+5. Run: npm install
+6. Run: npm start
+7. Open this address in your browser: http://localhost:3000
+
+To stop the server: press Ctrl+C in the terminal.
+
+GitHub note: node_modules is included as a local folder in this package, but it is ignored by Git. Do not upload node_modules to GitHub; users can run npm install to recreate it.
